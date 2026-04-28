@@ -13,12 +13,15 @@ import Login from "../pages/login";
 import Register from "../pages/Register";
 import Profile from "../pages/Profile";
 
+
 function Index() {
   return (
     <Router>
       <Header />
 
       <Routes>
+      
+
         <Route path="/" element={<Home />} />
         <Route path="/shop" element={<Shop />} />
         <Route path="/about" element={<About />} />
@@ -32,6 +35,7 @@ function Index() {
 
       <Footer />
     </Router>
+    
   );
 }
 
